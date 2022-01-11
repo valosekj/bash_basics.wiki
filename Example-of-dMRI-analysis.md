@@ -2,7 +2,7 @@
 
 Note - AP acquisition containing both diffusion-weighted volumes (e.g. b-value=1000) and b0 images, and PA acquisition with b0 images only are expected in this specific example.
 
-```
+```console
 # Split input AP DWI 4D volume and get _b0 and _dwi files
 separate_b0_and_dwi dwi_AP.nii.gz
 # Fetch total readout time    
